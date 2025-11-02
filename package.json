@@ -1,0 +1,29 @@
+{
+  "name": "figma-annotator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/cli.ts",
+    "dev": "ts-node src/cli.ts",
+    "save-evaluation": "ts-node src/scripts/save-evaluation.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0",
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.13.1",
+    "dotenv": "^17.2.3",
+    "openai": "^6.7.0",
+    "sharp": "^0.34.4"
+  }
+}
